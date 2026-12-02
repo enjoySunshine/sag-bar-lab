@@ -33,6 +33,7 @@
     "build": "tsdown",
     "typecheck": "tsc --project tsconfig.json",
     "test": "vitest run",
+    "scene": "node scene/sag-scene.mjs && node scene/render-png.mjs",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "test:browser": "node scripts/browser-smoke.mjs",

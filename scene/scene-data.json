@@ -1,0 +1,243 @@
+{
+  "title": "sag-bar-lab",
+  "bendPoints": [
+    {
+      "x": 0,
+      "y": 0
+    },
+    {
+      "x": 0,
+      "y": 4
+    },
+    {
+      "x": 6,
+      "y": 4
+    },
+    {
+      "x": 6,
+      "y": 0
+    }
+  ],
+  "curve": {
+    "kind": "cubic-bezier",
+    "weights": "pts Curve.bezier",
+    "steps": 480,
+    "maxY": 3,
+    "apex": {
+      "x": 3,
+      "y": 3
+    }
+  },
+  "rods": [
+    {
+      "height": 2,
+      "xFrom": 0,
+      "xTo": 6,
+      "style": "solid-hero"
+    },
+    {
+      "height": 3,
+      "xFrom": 0,
+      "xTo": 6,
+      "style": "solid-quiet"
+    },
+    {
+      "height": 4,
+      "xFrom": 0,
+      "xTo": 6,
+      "style": "dashed"
+    }
+  ],
+  "contactsHeight2": [
+    {
+      "x": 0.6905989232414965,
+      "y": 1.9999999999999993,
+      "x4": "0.6906",
+      "y4": "2.0000"
+    },
+    {
+      "x": 5.309401076758503,
+      "y": 2,
+      "x4": "5.3094",
+      "y4": "2.0000"
+    }
+  ],
+  "contactsHeight3": [
+    {
+      "x": 3,
+      "y": 3
+    }
+  ],
+  "contactsHeight4": [],
+  "threadEnds": [
+    {
+      "x": 0,
+      "y": 0,
+      "x4": "0.0000",
+      "y4": "0.0000"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "x4": "6.0000",
+      "y4": "0.0000"
+    }
+  ],
+  "bendPolygonArea": 24,
+  "shotLog": [
+    "高度2杆两个擦点：(0.6906, 2.0000)  (5.3094, 2.0000)",
+    "拱顶（压在高度3杆上，相切只擦一下）：(3.0000, 3.0000)",
+    "高度4杆：从 (0.0000, 4.0000) 拉直接到 (6.0000, 4.0000)，与软线碰面 0 次（没有碰面）",
+    "两个线头（地面高度0只接住这两点）：(0.0000, 0.0000)  (6.0000, 0.0000)"
+  ],
+  "checks": [
+    {
+      "name": "left contact x rounds to 0.6906",
+      "ok": true,
+      "detail": {
+        "got": "0.6906",
+        "exact": 0.6905989232414965
+      }
+    },
+    {
+      "name": "right contact x rounds to 5.3094",
+      "ok": true,
+      "detail": {
+        "got": "5.3094",
+        "exact": 5.309401076758503
+      }
+    },
+    {
+      "name": "left contact within 0.001 of 0.6906",
+      "ok": true,
+      "detail": 0.6905989232414965
+    },
+    {
+      "name": "right contact within 0.001 of 5.3094",
+      "ok": true,
+      "detail": 5.309401076758503
+    },
+    {
+      "name": "two contacts on y=2",
+      "ok": true,
+      "detail": [
+        [
+          "0.6906",
+          "2.0000"
+        ],
+        [
+          "5.3094",
+          "2.0000"
+        ]
+      ]
+    },
+    {
+      "name": "contacts sit exactly on rod height 2",
+      "ok": true,
+      "detail": [
+        1.9999999999999993,
+        2
+      ]
+    },
+    {
+      "name": "left contact x < 1",
+      "ok": true,
+      "detail": 0.6905989232414965
+    },
+    {
+      "name": "right contact x > 5",
+      "ok": true,
+      "detail": 5.309401076758503
+    },
+    {
+      "name": "apex is (3,3)",
+      "ok": true,
+      "detail": [
+        3,
+        3
+      ]
+    },
+    {
+      "name": "apex row coordinate 3.0000",
+      "ok": true,
+      "detail": [
+        "3.0000",
+        "3.0000"
+      ]
+    },
+    {
+      "name": "apex is the midpoint of the two contacts",
+      "ok": true,
+      "detail": 2.9999999999999996
+    },
+    {
+      "name": "equal horizontal apex-to-contact distances",
+      "ok": true,
+      "detail": [
+        2.3094010767585034,
+        2.309401076758503
+      ]
+    },
+    {
+      "name": "y=3 rod touched exactly once at apex (tangent)",
+      "ok": true,
+      "detail": [
+        {
+          "t": 0.5,
+          "x": 3,
+          "y": 3
+        }
+      ]
+    },
+    {
+      "name": "y=4 rod has zero meetings",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "curve maximum height is 3",
+      "ok": true,
+      "detail": 3
+    },
+    {
+      "name": "left thread end is (0,0)",
+      "ok": true,
+      "detail": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "right thread end is (6,0)",
+      "ok": true,
+      "detail": [
+        6,
+        0
+      ]
+    },
+    {
+      "name": "bend-point polygon area is 24 (0..6 x 0..4 rectangle)",
+      "ok": true,
+      "detail": 24
+    },
+    {
+      "name": "sampled line intersections reproduce both y=2 contacts",
+      "ok": true,
+      "detail": [
+        [
+          0.690621,
+          2
+        ],
+        [
+          5.309379,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "sampled line intersections find no y=4 contact",
+      "ok": true,
+      "detail": []
+    }
+  ]
+}

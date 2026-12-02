@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="760" viewBox="0 0 1020 760"
+     role="img" aria-label="Sag curve with rods at heights 2, 3 and 4">
+  <title>sag-bar-lab — soft line, rods at y=2 (solid), y=3 (tangent at apex), y=4 (dashed)</title>
+  <rect x="0" y="0" width="1020" height="760" fill="#ffffff"/>
+
+  <!-- ground at y=0: the straight line only holds the two thread ends -->
+  <line x1="120" y1="640" x2="900" y2="640"
+        stroke="#3d3d3d" stroke-width="3" stroke-linecap="butt"/>
+
+  <!-- height-3 rod: same straight rod, only brushes the apex (quiet solid) -->
+  <line x1="120" y1="250" x2="900" y2="250"
+        stroke="#8c8c8c" stroke-width="2" stroke-linecap="butt"/>
+
+  <!-- height-2 prop rod: solid, 0 -> 6 -->
+  <line x1="120" y1="380" x2="900" y2="380"
+        stroke="#0a0a0a" stroke-width="3.4" stroke-linecap="butt"/>
+
+  <!-- height-4 rod: dashed, clear above the whole curve, no solid dots -->
+  <line x1="120" y1="120" x2="900" y2="120"
+        stroke="#0a0a0a" stroke-width="2.8" stroke-dasharray="15 10" stroke-linecap="butt"/>
+
+  <!-- the continuous soft line: exact cubic Bezier through the four pull-bend points -->
+  <path d="M 120.00 640.00
+           C 120.00 120.00,
+             900.00 120.00,
+             900.00 640.00"
+        fill="none" stroke="#141414" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- the two y=2 brush contacts: solid dots -->
+  <circle cx="209.78" cy="380.00" r="9.5" fill="#000000"/>
+  <circle cx="810.22" cy="380.00" r="9.5" fill="#000000"/>
+
+  <!-- apex marker: one small ring above the y=2 solid rod, on the y=3 rod -->
+  <circle cx="510.00" cy="250.00" r="14" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+
+  <!-- the four pull-bend points: hollow small circles -->
+  <circle cx="120.00" cy="640.00" r="8.5" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+  <circle cx="120.00" cy="120.00" r="8.5" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+  <circle cx="900.00" cy="120.00" r="8.5" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+  <circle cx="900.00" cy="640.00" r="8.5" fill="#ffffff" stroke="#000000" stroke-width="2.2"/>
+</svg>
